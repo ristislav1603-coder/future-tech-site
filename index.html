@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Технології Майбутнього</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: #ffffff;
+        }
+        header {
+            background: #111;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: #00aaff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        /* Burger */
+        .burger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+        .burger span {
+            background: white;
+            height: 3px;
+            width: 25px;
+            margin: 4px 0;
+        }
+        @media(max-width: 768px) {
+            nav {
+                display: none;
+                flex-direction: column;
+                background: #111;
+                padding: 20px;
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 200px;
+            }
+            nav.active {
+                display: flex;
+            }
+            .burger {
+                display: flex;
+            }
+        }
+        .section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .section img {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+        footer {
+            background: #111;
+            padding: 20px;
+            text-align: center;
+            color: #aaa;
+        }
+    </style>
+    <script>
+        function toggleMenu() {
+            document.getElementById('menu').classList.toggle('active');
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Технології Майбутнього</h1>
+    <div class="burger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <nav id="menu">
+        <a href="#ai">Штучний інтелект</a>
+        <a href="#robots">Роботи</a>
+        <a href="#space">Космос</a>
+        <a href="#contact">Контакти</a>
+    </nav>
+</header>
+
+<section class="section" id="ai">
+    <h2>Штучний інтелект</h2>
+    <p>
+        Штучний інтелект вже сьогодні змінює наше життя — від смартфонів до медицини. 
+        У майбутньому ІІ стане ще розумнішим: зможе лікувати хвороби, допомагати у навчанні, 
+        створювати винаходи та навіть керувати цілими містами.
+    </p>
+    <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=1200&q=80" alt="AI" />
+</section>
+
+<section class="section" id="robots">
+    <h2>Роботи майбутнього</h2>
+    <p>
+        Роботи стають сильнішими, швидшими і точнішими. Вони зможуть виконувати важкі операції,
+        будувати міста, працювати на заводах та навіть допомагати вдома. Людство увійде в нову еру
+        автоматизації.
+    </p>
+    <img src="https://s3-eu-central-1.amazonaws.com/proit.prod/2024/05/2-The-S1-AI-powered-robot-is-out.jpg" />
+</section>
+
+<section class="section" id="space">
+    <h2>Освоєння космосу</h2>
+    <p>
+        Космічні технології розвиваються так швидко, що в найближчі роки люди зможуть жити на Місяці
+        та Марсі. Приватні компанії змагаються за право першими побудувати космічні колонії.
+    </p>
+    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80" alt="Space" />
+</section>
+
+<footer id="contact">
+    Створено: Ростислав Пичугін | Email: ristislav1603@gmail.com
+</footer>
+
+</body>
+</html>
